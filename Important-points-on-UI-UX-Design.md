@@ -1,5 +1,3 @@
-## UI/UX Crash Course
-
 ### What is UI Design? (User Interface Design)
 * A Digital medium that a user interacts with. E.g. Keyboard, Display Screen, website, App.
 
