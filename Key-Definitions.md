@@ -10,3 +10,6 @@
 * **justify-content** (Used to align the items): flex-start/flex-end/center/space-between/space-around/space-evenly
 * **align-items** (align's items in the cross axis): start/end/center
 ### By default the elements will stretch along the cross-axis.
+
+## Media Queries:
+* They help us to listen to different screen resolutions **@media (property){}**. The property here is applied to the html elements specified in the condition.
